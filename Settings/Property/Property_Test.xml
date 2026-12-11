@@ -1,0 +1,28 @@
+﻿<Properties><List>
+
+	<Property Name="Kyokaisen_TestProperty">
+		<DisplayName>境界线演示属性</DisplayName>
+		<DisplayValue>无所谓的啦</DisplayValue>
+		<Desc>演示属性，没有实际意义，只是为了展示一下境界线的附加数值该怎么写。</Desc>
+		<ShowInUI>0</ShowInUI>
+		<PropertyType>Dan|God</PropertyType>
+		<FunctionKind>战斗属性</FunctionKind>
+		<GenerateRandom>0</GenerateRandom>
+    
+		<!-- 以下为境界线属性。属性都满足原版游戏格式，即可以有Base, Addion, Weight，也可以用逗号分隔的字符串。具体教程见原版数据。 -->
+		<PracticeStage Base="1" Addion="0.2" Weight="1" /> <!-- PracticeStage指的是根据境界对此项属性的加成。原版已添加此项功能，不是境界线独有了。 -->
+		<GodAddition Base="1" Addion="0.1" Weight="1" /> <!-- GodAddition指的是根据真仙滞留劫数量对此项属性的加成。 -->
+		<Limit> <!-- Limit有两个属性，Max和Min。如果不写则默认为0。数据是根据境界来计算的。游戏有12境界，0是外门，12是真仙。 -->
+			<Max>0,0.5,0.5,0.5,1,1,1,5,5,5,20,20,20</Max>
+			<Min Base="1" Addion="0.1" Weight="1" />
+		</Limit>
+		<LimitBreakFlag>36118</LimitBreakFlag> <!-- LimitBreakFlag的数字是特殊旗帜的数字。一旦人物竖起此编号旗帜，这项属性就直接没有上下限，不受任何因素影响。 -->
+	
+		<BaseValue>0.1</BaseValue>
+		<MinValue>0</MinValue>
+		<Skills>
+			<li Name="Barrier" Weight="0.75" Base="1" Addion="0.05"/>
+		</Skills>
+	</Property>
+	
+</List></Properties>

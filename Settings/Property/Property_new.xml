@@ -1,0 +1,53 @@
+﻿<Properties><List>
+
+  <!-- 以下是新增属性，可以用你自己的mod来覆盖，Name正确就行。 -->
+  <Property Name="DanMake_BoostRate">
+		<DisplayName>超品丹练成几率</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>炼丹类型的功法超品丹药的产生几率。</Desc>
+		<ShowInUI>1</ShowInUI>
+		<PropertyType>Dan</PropertyType>
+		<FunctionKind>生产属性</FunctionKind>
+		<GenerateRandom>0</GenerateRandom>
+	
+		<BaseValue>1</BaseValue>
+		<MinValue>0</MinValue>
+		<MaxValue>1</MaxValue>
+		<Skills>
+			<li Name="Medicine" Weight="1" Base="0" Addion="0.005"/>
+		</Skills>
+	</Property>
+  
+  <Property Name="DanMake_BoostValue">
+		<DisplayName>超品丹药品阶加成</DisplayName>
+		<DisplayValue>{0:N0}阶</DisplayValue>
+		<Desc>炼丹类型的功法超品丹药的品阶加成值。</Desc>
+		<ShowInUI>1</ShowInUI>
+		<PropertyType>Dan</PropertyType>
+		<FunctionKind>生产属性</FunctionKind>
+		<GenerateRandom>0</GenerateRandom>
+	
+		<BaseValue>1</BaseValue>
+		<MinValue>0</MinValue>
+		<Skills>
+			<li Name="Medicine" Weight="1" Base="0" Addion="0.2"/>
+		</Skills>
+	</Property>
+  
+  <Property Name="FabaoMake_BoostRate">
+		<DisplayName>法宝炼制属性加成</DisplayName>
+		<DisplayValue>{0:P}</DisplayValue>
+		<Desc>炼器类型的功法炼成法宝时对法宝属性的加成比例。</Desc>
+		<ShowInUI>1</ShowInUI>
+		<PropertyType>Dan</PropertyType>
+		<FunctionKind>生产属性</FunctionKind>
+		<GenerateRandom>0</GenerateRandom>
+	
+		<BaseValue>1</BaseValue>
+		<MinValue>0</MinValue>
+		<Skills>
+			<li Name="Manual" Weight="1" Base="1" Addion="0.025"/>
+		</Skills>
+	</Property>
+
+</List></Properties>

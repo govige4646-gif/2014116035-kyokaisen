@@ -1,0 +1,5 @@
+ID	Type	Kind	Name	fParam	fParam2	Lv	Des	Disname
+	分类	词条类型	词条名称	数值1:秘籍：道行最小值；属性：addv	数值2:秘籍：道行最大值；属性：addp	等级		
+36120	Disciple	Special	Flag	36120		8	将一缕强大的分神附在此物之上，可赋予装备者突破灵气上限的能力。	灵气上限突破
+36121	Disciple	Special	FuActiveCount			8	将一缕强大的分神附在此物之上，可使装备者能够激活更多的符咒。	符咒栏加一
+36100	Fabao	Property	NpcFight_FabaoNum	1		6	将一些能够增强法宝驾驭数量的领悟寄托在此物之上。	数量之悟
